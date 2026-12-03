@@ -40,4 +40,4 @@ flutter test
 
 ## One thing I would improve
 
-<!-- notifications, better ui this is very minimalistic using just the list, appbar etc features taught in class  -->
+ notifications, better ui this is very minimalistic using just the list, appbar etc features taught in class 
